@@ -1,7 +1,7 @@
 {
-  "versionName": "2.1.3",
-  "versionCode": 36,
-  "apkUrl": "https://github.com/sam7flash/wcl_fota/releases/download/app-v2.1.3/WordClock.apk",
-  "sha256": "AE6CAEBFC7DED002BA8F2D659B7CEDCA2D94B4F3D66AE7B4EB60DD020B59CBAC",
+  "versionName": "2.1.4",
+  "versionCode": 37,
+  "apkUrl": "https://github.com/sam7flash/wcl_fota/releases/download/app-v2.1.4/WordClock.apk",
+  "sha256": "8f4b37e19ff783cbe5079f8299ce1659882340bd7857d0cf82c531a422afa4ff",
   "notes": "App update system added."
 }
